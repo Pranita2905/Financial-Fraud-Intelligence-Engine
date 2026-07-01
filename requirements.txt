@@ -1,0 +1,24 @@
+# Core Data Science
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Graph Analysis
+networkx
+
+# Dashboard
+streamlit
+
+# Model Persistence
+joblib
+
+# Utilities
+scipy
